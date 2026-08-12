@@ -1,0 +1,27 @@
+{
+  "titulo": "Investigación: ruido Perlin y visualización generativa",
+  "curso": "Cálculo 2",
+  "resumen": "Análisis del ruido Perlin como base para sistemas generativos, mapas orgánicos y texturas sintéticas en entornos visuales interactivos.",
+  "objetivos": [
+    "Comprender la estructura matemática del ruido Perlin.",
+    "Relacionar la interpolación suave con continuidad espacial.",
+    "Explorar aplicaciones visuales en branding, fondos y arte digital."
+  ],
+  "metodologia": [
+    "Modelado matemático desde interpolación lineal y gradientes vectoriales.",
+    "Diseño visual con resultados numéricos representados en mallas 2D.",
+    "Evaluación cualitativa del resultado estético y de continuidad del patrón."
+  ],
+  "observaciones": [
+    "El ruido Perlin genera variación continua sin discontinuidades abruptas.",
+    "Su uso es útil para simular terrenos, paisajes y movimiento orgánico.",
+    "La suavidad del patrón depende de la interpolación y de la resolución del espacio."
+  ],
+  "aplicaciones": [
+    "Fondos generativos",
+    "Texturas procedurales",
+    "Mapas de ruido para simulación",
+    "Arte digital interactivo"
+  ],
+  "conclusion": "El ruido Perlin es una herramienta útil para crear un valor visual más natural y orgánico en interfaces y experiencias generativas."
+}

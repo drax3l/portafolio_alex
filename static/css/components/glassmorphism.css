@@ -1,0 +1,71 @@
+.panel-glass {
+  background: rgba(15, 23, 42, 0.7);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  box-shadow: 0 20px 60px rgba(15, 23, 42, 0.35);
+  backdrop-filter: blur(14px);
+}
+
+.cajon-flotante {
+  padding: 20px;
+  border-radius: 18px;
+}
+
+.cajon-flotante__section + .cajon-flotante__section {
+  margin-top: 20px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  letter-spacing: 0.12em;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.minimapa {
+  padding: 16px;
+  border-radius: 18px;
+  margin-top: 24px;
+}
+
+.minimapa__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.minimapa__point {
+  display: block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: rgba(167, 187, 214, 0.35);
+  margin: 0 auto;
+}
+
+.minimapa__point--active {
+  background: var(--accent-strong);
+  box-shadow: 0 0 16px rgba(56, 189, 248, 0.75);
+}
+
+.modal-terminal {
+  width: min(720px, 90vw);
+  border-radius: 18px;
+  background: rgba(11, 19, 32, 0.95);
+}
+
+.modal-terminal__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.modal-terminal__body {
+  margin: 0;
+  padding: 20px;
+  color: #a7f3d0;
+  font-family: "Consolas", monospace;
+  overflow: auto;
+}

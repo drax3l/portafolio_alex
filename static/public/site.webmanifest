@@ -1,0 +1,16 @@
+{
+  "name": "Portafolio Alex",
+  "short_name": "Alex",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07111c",
+  "theme_color": "#0ea5e9",
+  "description": "Portfolio personal de Alex con proyectos y investigación matemática.",
+  "icons": [
+    {
+      "src": "/static/public/favicon.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    }
+  ]
+}

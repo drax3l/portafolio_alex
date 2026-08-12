@@ -1,0 +1,32 @@
+{
+  "id": "cli_webstarter",
+  "nombre": "WebStarter CLI",
+  "tipo": "Herramienta de línea de comandos",
+  "estado": "Publicado",
+  "anio": 2023,
+  "stack": ["Python", "Click", "PyPI", "GitHub Actions", "pytest"],
+  "resumen": "CLI para generar proyectos web con plantillas reutilizables, validación de estructura y soporte acelerado para equipos pequeños.",
+  "descripcion": [
+    "Creé una herramienta para inicializar proyectos con una estructura base y dependencias predeterminadas.",
+    "Automatizé validaciones y generación de archivos para reducir tiempos de arranque en nuevos desarrollos.",
+    "Preparé documentación clara y ejemplos de uso para facilitar la adopción en equipos de ingeniería."
+  ],
+  "resultados": [
+    "Publicación en PyPI con instalación rápida por pip.",
+    "Reducción del tiempo de configuración inicial en un 60%.",
+    "Estandarización para proyectos repetitivos y boilerplate común."
+  ],
+  "links": {
+    "github": "https://github.com/alex/webstarter-cli",
+    "pypi": "https://pypi.org/project/webstarter-cli/",
+    "documentacion": "https://webstarter-cli.readthedocs.io"
+  },
+  "destacados": {
+    "modulos": ["Scaffolding", "Templates", "Validación", "Generación", "CI"],
+    "metricas": {
+      "descargas": "1k+",
+      "version": "1.4.2",
+      "soporte": "Cross-platform"
+    }
+  }
+}

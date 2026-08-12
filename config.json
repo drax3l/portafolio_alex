@@ -1,0 +1,19 @@
+{
+  "site": {
+    "title": "Portafolio Alex",
+    "description": "Portfolio personal con enfoque en ingeniería, matemática visual y experiencia digital.",
+    "base_url": "https://alexportfolio.dev",
+    "language": "es",
+    "theme": "dark"
+  },
+  "social": {
+    "github": "https://github.com/alex",
+    "linkedin": "https://www.linkedin.com/in/alex",
+    "email": "alex@portfolio.dev"
+  },
+  "seo": {
+    "robots": true,
+    "sitemap": true,
+    "open_graph": true
+  }
+}

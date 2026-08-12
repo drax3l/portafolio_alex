@@ -1,0 +1,32 @@
+{
+  "id": "expo_mobile",
+  "nombre": "Expo Mobile Dashboard",
+  "tipo": "Aplicación móvil + experiencia personalizada",
+  "estado": "Beta",
+  "anio": 2025,
+  "stack": ["Expo", "React Native", "TypeScript", "Firebase", "Jest"],
+  "resumen": "Aplicación móvil para monitorizar estados, notificaciones y accesos de usuarios con soporte a redes y configuración dinámica.",
+  "descripcion": [
+    "Desarrollé una app móvil con navegación fluida y diseño orientado a procesos de monitoreo y operación.",
+    "Configuré estrategias de testing para validar flujos críticos en escenarios reales con cambios de conexión.",
+    "Implementé sincronización de datos, control de caché y UX pensada para métricas rápidas."
+  ],
+  "resultados": [
+    "Reducción de errores de navegación con pruebas de flujo key-user.",
+    "Mejora de estabilidad en entornos con conexión intermitente.",
+    "Más claridad para la operación diaria del equipo."
+  ],
+  "links": {
+    "github": "https://github.com/alex/expo-mobile-dashboard",
+    "store": "https://apps.apple.com/app/expo-mobile-dashboard",
+    "documentacion": "https://docs.mobile-dashboard.dev"
+  },
+  "destacados": {
+    "modulos": ["Notificaciones", "Perfil", "Monitoreo", "Sincronización", "Testing"],
+    "metricas": {
+      "usuarios": "500+",
+      "rating": "4.8/5",
+      "tiempo_respuesta": "< 2s"
+    }
+  }
+}

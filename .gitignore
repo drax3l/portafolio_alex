@@ -1,0 +1,24 @@
+# Dependencias
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Build y salida
+/dist/
+/build/
+/.cache/
+
+# Archivos locales
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistemas operativos
+Desktop.ini

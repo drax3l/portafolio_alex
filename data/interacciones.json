@@ -1,0 +1,34 @@
+{
+  "ui": {
+    "brand": "Alex / Portfolio",
+    "tagline": "Mapas de producto, código e interacción",
+    "navegacion": {
+      "inicio": "Inicio",
+      "proyectos": "Proyectos",
+      "sobre_mi": "Sobre mí",
+      "contacto": "Contacto"
+    },
+    "acciones": {
+      "ver_proyecto": "Ver proyecto",
+      "descargar_cv": "Descargar CV",
+      "abrir_terminal": "Abrir terminal",
+      "volver": "Volver"
+    }
+  },
+  "microcopy": {
+    "welcome": "Explora cada nodo del portfolio como si fuera un mapa interactivo.",
+    "intro": "Construyo sistemas útiles, claros y con intención productiva.",
+    "cta": "Hablemos de tu próximo producto o mejora de infraestructura."
+  },
+  "config": {
+    "tema": "dark",
+    "animacion": true,
+    "minimap": true,
+    "mostrar_codigo": true,
+    "mapa_2d": {
+      "x": 0,
+      "y": 0,
+      "zoom": 1
+    }
+  }
+}

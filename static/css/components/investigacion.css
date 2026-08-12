@@ -1,0 +1,60 @@
+.nodo-investigacion {
+  padding: 28px;
+  border-radius: 20px;
+  background: rgba(15, 23, 42, 0.7);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+}
+
+.nodo-investigacion__header {
+  margin-bottom: 20px;
+}
+
+.nodo-investigacion__header h2 {
+  margin: 10px 0 0;
+  font-size: clamp(1.8rem, 3vw, 2.8rem);
+  line-height: 1.2;
+}
+
+.nodo-investigacion__body {
+  color: var(--text-muted);
+  font-size: 1.02rem;
+  line-height: 1.9;
+}
+
+.nodo-investigacion__body h3,
+.nodo-investigacion__body h4 {
+  color: var(--text-primary);
+  margin-top: 1.4rem;
+  margin-bottom: 0.7rem;
+}
+
+.nodo-investigacion__body p,
+.nodo-investigacion__body li {
+  margin-bottom: 0.9rem;
+}
+
+.nodo-investigacion__body ul,
+.nodo-investigacion__body ol {
+  padding-left: 1.25rem;
+}
+
+.nodo-investigacion__body strong {
+  color: var(--text-primary);
+}
+
+.nodo-investigacion__body blockquote {
+  margin: 1.5rem 0;
+  padding: 1rem 1.2rem;
+  border-left: 3px solid var(--accent);
+  background: rgba(125, 211, 252, 0.04);
+  border-radius: 8px;
+  color: var(--text-primary);
+}
+
+.nodo-investigacion__body code {
+  background: rgba(148, 163, 184, 0.08);
+  padding: 0.2rem 0.45rem;
+  border-radius: 6px;
+  font-family: 'Consolas', monospace;
+  color: #b8f3d4;
+}
