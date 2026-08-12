@@ -1,0 +1,23 @@
+<section id="node-south" class="spatial-node spatial-node--south" data-x="0" data-y="1">
+  <div class="node-wrapper">
+    <button class="nav-return" data-target="node-center">← Volver al centro</button>
+    <article class="nodo-rama panel-glass fade-in" id="contact">
+      <div class="nodo-rama__header">
+        <span class="chip chip--contact">Contacto</span>
+        <h2>Hablemos</h2>
+      </div>
+      <p class="contact-cta">{{ interacciones.microcopy.cta }}</p>
+      <div class="contact-links">
+        <a href="mailto:{{ perfil.persona.email }}" class="btn btn--primary">
+          ✉️ {{ perfil.persona.email }}
+        </a>
+        <a href="{{ perfil.persona.linkedin }}" class="btn btn--ghost" target="_blank" rel="noopener">
+          🔗 LinkedIn
+        </a>
+        <a href="{{ perfil.persona.github }}" class="btn btn--ghost" target="_blank" rel="noopener">
+          ⟨/⟩ GitHub
+        </a>
+      </div>
+    </article>
+  </div>
+</section>

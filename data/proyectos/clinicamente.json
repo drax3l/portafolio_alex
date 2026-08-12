@@ -1,0 +1,32 @@
+{
+  "id": "clinicamente",
+  "orden": 1,
+  "activo": true,
+  "titulo": "ClinicaMente",
+  "tipo": "Aplicación Móvil Integral",
+  "etiqueta": "Destacado",
+  "color_etiqueta": "var(--accent)",
+  "ano": "2024",
+  "resumen": "Aplicación móvil para la gestión de clínicas y atención psicológica. Incluye programación de citas, registro de notas clínicas, disponibilidad de horarios, historial de pacientes y un sistema de chat integrado.",
+  "stack": ["React Native", "Expo", "Java", "Spring Boot", "APIs REST"],
+  "descripcion_larga": [
+    "Aplicación móvil para la gestión de clínicas y atención psicológica. Incluye programación de citas, registro de notas clínicas, disponibilidad de horarios, historial de pacientes y un sistema de chat integrado."
+  ],
+  "enlaces": [
+    {
+      "tipo": "github",
+      "url": "https://github.com/drax3l/clinicamente_app_frontend.git",
+      "label": "Frontend"
+    },
+    {
+      "tipo": "github",
+      "url": "https://github.com/drax3l/ClinicaMente.git",
+      "label": "Backend"
+    }
+  ],
+  "descarga_directa": {
+    "url": "/static/media/docs/ClinicaMente.apk",
+    "filename": "ClinicaMente.apk",
+    "label": "Descargar APK"
+  }
+}

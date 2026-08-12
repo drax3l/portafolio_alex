@@ -1,0 +1,21 @@
+{
+  "id": "inv_perlin",
+  "orden": 1,
+  "titulo": "Geometría diferencial de curvas y superficies - Aplicación en Perlin Noise",
+  "curso": "Cálculo II",
+  "fecha": "2026 I",
+  "etiqueta": "Matemática Aplicada",
+  "resumen": "Análisis de la relación entre los conceptos fundamentales de la geometría diferencial y su aplicación en algoritmos de generación procedural utilizados en gráficos por computadora.",
+  "objetivos": [
+    "Explicar los fundamentos vectoriales en el espacio tridimensional.",
+    "Describir los componentes del Triedro de Frenet y su importancia en el análisis geométrico.",
+    "Examinar el funcionamiento del algoritmo de Ruido de Perlin en la generación de superficies continuas."
+  ],
+  "metodologia": [
+    "Modelado de curvas mediante el Triedro de Frenet (Tangente, Normal, Binormal).",
+    "Estudio de las medidas de variación geométrica (Curvatura y Torsión).",
+    "Interpolación matemática y cálculo de gradientes pseudaleatorios para el Ruido de Perlin."
+  ],
+  "conclusion": "La geometría diferencial no es solo teórica; representa una base matemática esencial para el desarrollo de gráficos computacionales, permitiendo describir y controlar el comportamiento local de superficies generadas, y dando como resultado texturas y terrenos realistas.",
+  "documento_url": "static/docs/informe_calculo2.pdf"
+}

@@ -1,9 +1,17 @@
-<dialog class="modal-terminal panel-glass" aria-label="Terminal del portfolio">
+<dialog id="terminal-modal" class="modal-terminal panel-glass">
   <div class="modal-terminal__header">
-    <strong>Terminal</strong>
-    <button type="button" class="modal-terminal__close">Cerrar</button>
+    <strong>drax3l@portfolio:~$</strong>
+    <button type="button" class="modal-terminal__close" id="close-terminal">✕</button>
   </div>
-  <pre class="modal-terminal__body"><code>alex@portfolio:~$ npm run dev
-> portfolio booting...
-> rendering experience map...</code></pre>
+  <pre class="modal-terminal__body"><code>$ python build.py
+  ✓ Datos cargados: perfil, proyectos, investigación
+  ✓ Plantillas compiladas
+  ✓ dist/index.html generado
+  ✓ Assets estáticos copiados
+
+$ echo "Build completado — {{ build_meta.timestamp }}"
+  Build completado — {{ build_meta.timestamp }}
+
+$ cat version.txt
+  v{{ build_meta.version }} | SSG propio | Sin frameworks</code></pre>
 </dialog>

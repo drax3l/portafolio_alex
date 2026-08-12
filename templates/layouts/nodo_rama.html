@@ -1,10 +1,81 @@
-<article class="nodo-rama panel-glass">
-  <div class="nodo-rama__header">
-    <span class="chip">NODO</span>
-    <h2>{% block nodo_titulo %}Proyecto{% endblock %}</h2>
-  </div>
+<article class="nodo-rama panel-glass project-card fade-in" data-project="{{ proyecto.id }}">
+  <figure class="project-cover">
+    <picture>
+      <source srcset="static/media/img/projects/{{ proyecto.id }}-cover.webp" type="image/webp">
+      <img src="static/media/img/projects/{{ proyecto.id }}-cover.jpg" alt="Portada de {{ proyecto.titulo }}" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+      <div class="project-cover__placeholder" style="display: none;">
+        <span class="placeholder-icon">💻</span>
+      </div>
+    </picture>
+  </figure>
 
-  <div class="nodo-rama__body">
-    {% block nodo_contenido %}{% endblock %}
+  <div class="nodo-rama__header">
+    <div>
+      <span class="chip" style="--chip-color: {{ proyecto.color_etiqueta }}">{{ proyecto.etiqueta }}</span>
+      <span class="chip chip--year">{{ proyecto.ano }}</span>
+    </div>
+    <span class="project-type">{{ proyecto.tipo }}</span>
   </div>
+  
+  <h3 class="project-title">{{ proyecto.titulo }}</h3>
+  <p class="project-summary">{{ proyecto.resumen }}</p>
+  
+  <div class="project-stack">
+    {% for tech in proyecto.stack %}
+      <span class="tag">{{ tech }}</span>
+    {% endfor %}
+  </div>
+  
+  <div class="project-description">
+    {% for desc in proyecto.descripcion_larga %}
+      <p>{{ desc }}</p>
+    {% endfor %}
+  </div>
+  
+  {% if proyecto.metricas %}
+  <div class="project-metrics">
+    {% for metrica in proyecto.metricas %}
+    <div class="metric">
+      <span class="metric__value">{{ metrica.valor }}</span>
+      <span class="metric__label">{{ metrica.etiqueta }}</span>
+    </div>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  <footer class="project-links">
+    {% for link in proyecto.enlaces %}
+      <a href="{{ link.url }}" class="project-link" target="_blank" rel="noopener" title="{{ link.label }}">
+        {% if link.tipo == "github" %}
+          <svg class="icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27-.01-1.13-.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"></path></svg>
+        {% endif %}
+        {% if link.tipo == "demo" %}
+          <svg class="icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M14.06 2.6a1 1 0 0 0-.66-.6 9.8 9.8 0 0 0-4.73.6L6 3.7l-2.9 2.9a1 1 0 0 0-.2.3L2 10.8a1 1 0 0 0 .8 1.3l2.8.5 2.1 2.1a1 1 0 0 0 1.2.1l3.5-2.4a1 1 0 0 0 .3-1.2l-1.3-4.7 1.3-2.9a1 1 0 0 0 .06-.9zM7.1 11.4 5.3 9.6l3-1.7 1.7 3-2.9.5zm4.8-4.9-1.2 3.4-3.5-1.9 1.9-3.5 3.4-1.2c.2.6.4 1.2.5 1.8a5 5 0 0 1-1.1 1.4z"></path></svg>
+        {% endif %}
+        {% if link.tipo == "docs" %}
+          <svg class="icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M3 2a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2zm2-1a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H5zm1 3h4v1H6V4zm0 2h4v1H6V6zm0 2h4v1H6V8zm0 2h4v1H6v-1z"></path></svg>
+        {% endif %}
+        {% if link.tipo == "pypi" %}
+          <svg class="icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0L2 3v10l6 3 6-3V3L8 0zm4 11.5L8 13.7 4 11.5v-7L8 2.3l4 2.2v7zM8 3.5L5.2 5 8 6.5 10.8 5 8 3.5z"></path></svg>
+        {% endif %}
+        <span class="action-btn__label">{{ link.label }}</span>
+      </a>
+    {% endfor %}
+
+    {% if proyecto.descarga_directa %}
+      <a href="{{ proyecto.descarga_directa.url }}" class="btn btn--primary" download="{{ proyecto.descarga_directa.filename }}">
+        <svg class="icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M2 13h12v2H2v-2zm6-11v8.5l-3.3-3.2-.7.7L8 12.2l4-4-.7-.7L8 10.5V2H7z"></path></svg>
+        {{ proyecto.descarga_directa.label }}
+      </a>
+    {% endif %}
+  </footer>
+
+  {% if proyecto.comando_instalacion %}
+  <div class="project-install-cmd">
+    <div class="cmd-icon">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>
+    </div>
+    <code>{{ proyecto.comando_instalacion }}</code>
+  </div>
+  {% endif %}
 </article>

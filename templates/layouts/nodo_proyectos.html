@@ -1,0 +1,15 @@
+<section id="node-east" class="spatial-node spatial-node--east" data-x="1" data-y="0">
+  <div class="node-wrapper">
+    <button class="nav-return" data-target="node-center">← Volver al centro</button>
+    <header class="node-header">
+      <span class="chip">Proyectos</span>
+      <h2>Lo que he construido</h2>
+      <p class="lead">Cada proyecto es un sistema resuelto — desde APIs hasta herramientas CLI.</p>
+    </header>
+    <div class="projects-grid">
+      {% for proyecto in proyectos %}
+        {% include "layouts/nodo_rama.html" %}
+      {% endfor %}
+    </div>
+  </div>
+</section>

@@ -1,11 +1,48 @@
-<aside class="cajon-flotante panel-glass" aria-label="Panel lateral">
+<div class="cajon-flotante panel-glass">
   <div class="cajon-flotante__section">
     <p class="eyebrow">Estado</p>
-    <h3>Disponible</h3>
+    <h3 style="color: var(--success); font-size: 0.95rem;">● {{ perfil.persona.disponibilidad }}</h3>
+  </div>
+  <div class="cajon-flotante__section">
+    <p class="eyebrow">Ubicación</p>
+    <p>{{ perfil.persona.ubicacion }}</p>
+  </div>
+  <div class="cajon-flotante__section">
+    <p class="eyebrow">Especialidades</p>
+    <p style="font-weight: 500; color: var(--text-primary); margin-bottom: 4px;">Arquitectura & Backend</p>
+    <p style="font-size: 0.8rem; margin-bottom: 12px;">Diseño de Sistemas, Java, Node.js, APIs REST</p>
+    
+    <p style="font-weight: 500; color: var(--text-primary); margin-bottom: 4px;">Desarrollo Móvil</p>
+    <p style="font-size: 0.8rem; margin-bottom: 12px;">React Native, UX/UI</p>
+
+    <p style="font-weight: 500; color: var(--text-primary); margin-bottom: 4px;">Ciberseguridad <span style="color:var(--accent); font-size:0.7rem;">(En aprendizaje)</span></p>
+    <p style="font-size: 0.8rem;">Análisis de Vulnerabilidades, Kali Linux</p>
+  </div>
+  
+  <hr class="cajon-divider">
+  
+  <div class="cajon-section">
+    <h3 class="cajon-section__title">EDUCACIÓN</h3>
+    <div class="cajon-item">
+      <h4 class="cajon-item__title">Estudiante de Ingeniería de Sistemas</h4>
+      <a href="https://uandina.edu.pe/" target="_blank" rel="noopener noreferrer" class="cajon-item__link">
+        Universidad Andina del Cusco
+      </a>
+      <div class="cajon-logos-edu">
+        <img src="/static/media/img/uac_logo.png" alt="UAC Logo" class="edu-logo uac-logo">
+        <img src="/static/media/img/sistemas_logo.png" alt="Ingeniería de Sistemas Logo" class="edu-logo sis-logo">
+      </div>
+    </div>
   </div>
 
-  <div class="cajon-flotante__section">
-    <p class="eyebrow">Especialidad</p>
-    <p>Productos digitales con enfoque técnico y visual.</p>
+  <hr class="cajon-divider">
+
+  <div class="cajon-section">
+    <h3 class="cajon-section__title">SOFT SKILLS</h3>
+    <div class="soft-skills-tags">
+      {% for skill in perfil.habilidades.soft_skills %}
+        <span class="skill-tag">{{ skill }}</span>
+      {% endfor %}
+    </div>
   </div>
-</aside>
+</div>

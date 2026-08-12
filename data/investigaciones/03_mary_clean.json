@@ -1,0 +1,21 @@
+{
+  "id": "inv_maryclean",
+  "orden": 3,
+  "titulo": "Modelado y Programación de BD para Lavandería Mary Clean",
+  "curso": "Modelado de base de datos",
+  "fecha": "2026",
+  "etiqueta": "Base de Datos",
+  "resumen": "Diseño e implementación de una base de datos relacional robusta (SQL Server) para gestionar el flujo operativo de una lavandería, automatizando procesos y asegurando la integridad referencial.",
+  "objetivos": [
+    "Diseñar un esquema relacional normalizado hasta la Tercera Forma Normal (3NF).",
+    "Simular cargas de trabajo reales utilizando generación masiva de datos (Python + Faker).",
+    "Implementar seguridad y auditoría activa mediante Triggers y Stored Procedures."
+  ],
+  "metodologia": [
+    "Normalización de Datos para evitar anomalías y redundancias.",
+    "Desarrollo de Scripts en Python para poblar más de 200 clientes y transacciones.",
+    "Creación de Vistas, Procedimientos Almacenados (Cálculos Financieros) y Disparadores (Triggers de Auditoría)."
+  ],
+  "conclusion": "La aplicación rigurosa de las reglas de normalización y la programación avanzada dentro del motor de base de datos lograron encapsular la lógica del negocio, reducir drásticamente los errores manuales y dotar al sistema de trazabilidad financiera segura.",
+  "documento_url": "static/docs/mary_clean_db.pdf"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "maryclean",
+  "orden": 2,
+  "activo": true,
+  "titulo": "MaryClean",
+  "tipo": "Base de Datos Transaccional",
+  "etiqueta": "Arquitectura de Datos",
+  "color_etiqueta": "var(--warning)",
+  "ano": "2023",
+  "resumen": "Sistema de gestión de base de datos transaccional para lavandería comercial. Garantiza integridad referencial, seguridad, disponibilidad y trazabilidad de la información.",
+  "stack": ["SQL Server 2019", "T-SQL", "Python", "Faker", "Pandas"],
+  "descripcion_larga": [
+    "Proyecto de implementación de base de datos transaccional para lavandería comercial. Garantiza integridad referencial, seguridad, disponibilidad y trazabilidad de la información, reemplazando el manejo manual.",
+    "Combina lógica de negocio en T-SQL con automatización y generación masiva de datos de prueba mediante scripts en Python."
+  ],
+  "enlaces": [
+    {
+      "tipo": "github",
+      "url": "https://github.com/drax3l/Proyecto_Lavanderia_MaryClean.git",
+      "label": "Docs & SQL"
+    },
+    {
+      "tipo": "github",
+      "url": "https://github.com/drax3l/maryclean.git",
+      "label": "Proyecto"
+    }
+  ]
+}

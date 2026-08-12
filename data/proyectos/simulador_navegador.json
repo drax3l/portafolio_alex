@@ -1,0 +1,23 @@
+{
+  "id": "simulador_navegador",
+  "orden": 4,
+  "activo": true,
+  "titulo": "Simulador de Navegador",
+  "tipo": "Algoritmia & Estructuras",
+  "etiqueta": "Académico",
+  "color_etiqueta": "var(--text-muted)",
+  "ano": "2022",
+  "resumen": "Aplicación de escritorio enfocada en la aplicación práctica de Estructuras de Datos, implementando un motor de historial interactivo.",
+  "stack": ["Python", "Tkinter", "POO", "Estructuras de Datos"],
+  "descripcion_larga": [
+    "Aplicación de escritorio enfocada en la aplicación práctica de Estructuras de Datos.",
+    "Implementa un motor de historial interactivo construido desde cero utilizando Nodos y un algoritmo de Doble Pila (LIFO) para gestionar la navegación (Atrás/Adelante), agrupamiento por fechas y eventos de interfaz."
+  ],
+  "enlaces": [
+    {
+      "tipo": "github",
+      "url": "https://github.com/drax3l/mi_primer_proyecto_universitario.git",
+      "label": "Repositorio"
+    }
+  ]
+}

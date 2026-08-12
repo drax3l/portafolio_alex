@@ -3,29 +3,77 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>{% block title %}Alex Portfolio{% endblock %}</title>
-    <meta name="description" content="{% block description %}Portfolio personal de Alex{% endblock %}" />
-    {% include "seo/meta_tags.html" %}
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/base/reset.css') }}" />
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/base/variables.css') }}" />
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/layout/grid_espacial.css') }}" />
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/components/glassmorphism.css') }}" />
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/components/tipografia.css') }}" />
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/animations/transiciones.css') }}" />
-    {% block head %}{% endblock %}
+    <title>{{ config.title }}</title>
+    <meta name="description" content="{{ config.description }}" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="{{ config.title }}" />
+    <meta property="og:description" content="{{ config.description }}" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="{{ config.title }}" />
+    <link rel="canonical" href="{{ config.base_url }}" />
+
+    <!-- PWA / Favicon -->
+    <link rel="icon" type="image/svg+xml" href="static/public/favicon.svg" />
+    <link rel="manifest" href="static/public/site.webmanifest" />
+
+    <!-- Tipografía -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="static/css/base/reset.css?v={{ build_meta.timestamp_hash }}" />
+    <link rel="stylesheet" href="static/css/base/variables.css?v={{ build_meta.timestamp_hash }}" />
+    <link rel="stylesheet" href="static/css/layout/grid_espacial.css?v={{ build_meta.timestamp_hash }}" />
+    <link rel="stylesheet" href="static/css/components/glassmorphism.css?v={{ build_meta.timestamp_hash }}" />
+    <link rel="stylesheet" href="static/css/components/tipografia.css?v={{ build_meta.timestamp_hash }}" />
+    <link rel="stylesheet" href="static/css/components/investigacion.css?v={{ build_meta.timestamp_hash }}" />
+    <link rel="stylesheet" href="static/css/animations/transiciones.css?v={{ build_meta.timestamp_hash }}" />
   </head>
   <body>
-    <div class="app-shell">
-      {% block content %}{% endblock %}
-    </div>
+    {% include "components/loading_screen.html" %}
 
-    <script src="{{ url_for('static', filename='js/core/state_manager.js') }}"></script>
-    <script src="{{ url_for('static', filename='js/core/navegacion.js') }}"></script>
-    <script src="{{ url_for('static', filename='js/math_models/boolean_logic.js') }}"></script>
-    <script src="{{ url_for('static', filename='js/math_models/cinematic_params.js') }}"></script>
-    <script src="{{ url_for('static', filename='js/math_models/vector_utils.js') }}"></script>
-    <script src="{{ url_for('static', filename='js/render/background_canvas.js') }}"></script>
-    <script src="{{ url_for('static', filename='js/utils/event_debouncer.js') }}"></script>
-    {% block scripts %}{% endblock %}
+    <!-- ═══ Canvas de fondo: Campo vectorial Perlin Noise ═══ -->
+    <!-- Insertado dinámicamente por background_canvas.js -->
+
+    <!-- ═══ CONTENEDOR DEL MAPA 2D ═══ -->
+    <div id="spatial-viewport" class="spatial-viewport">
+      <div id="spatial-world" class="spatial-world">
+
+        <!-- ─── CENTRO: Home / Presentación ─── -->
+        {% include "layouts/centro.html" %}
+
+        <!-- ─── NORTE: Investigación ─── -->
+        {% include "layouts/nodo_investigacion.html" %}
+
+        <!-- ─── ESTE: Proyectos ─── -->
+        {% include "layouts/nodo_proyectos.html" %}
+
+        <!-- ─── OESTE: Intereses ─── -->
+        {% include "layouts/nodo_intereses.html" %}
+
+        <!-- ─── SUR: Contacto ─── -->
+        {% include "layouts/nodo_contacto.html" %}
+
+      </div><!-- /spatial-world -->
+    </div><!-- /spatial-viewport -->
+
+    <!-- ═══ Componentes Flotantes ═══ -->
+    {% include "layouts/hud_navegacion.html" %}
+    {% include "components/modal_terminal.html" %}
+    {% include "components/performance_toggle.html" %}
+
+    <!-- ═══ Scripts ═══ -->
+    <script src="static/js/math_models/perlin_noise.js?v={{ build_meta.timestamp_hash }}"></script>
+    <script src="static/js/math_models/boolean_logic.js?v={{ build_meta.timestamp_hash }}"></script>
+    <script src="static/js/render/background_canvas.js?v={{ build_meta.timestamp_hash }}"></script>
+    <script src="static/js/core/navegacion.js?v={{ build_meta.timestamp_hash }}"></script>
+    <script src="static/js/core/modal_controller.js?v={{ build_meta.timestamp_hash }}"></script>
+    <script src="static/js/core/loading_screen.js?v={{ build_meta.timestamp_hash }}"></script>
+    <script src="static/js/core/performance_toggle.js?v={{ build_meta.timestamp_hash }}"></script>
+
+    <!-- Build: {{ build_meta.timestamp }} -->
   </body>
 </html>

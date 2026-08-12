@@ -1,10 +1,29 @@
 <div class="minimapa panel-glass" aria-label="Minimapa del portfolio">
+  <p class="eyebrow" style="text-align:center; margin-bottom: 12px; font-size: 0.7rem;">🗺️ Mapa de Navegación</p>
   <div class="minimapa__grid">
-    <span class="minimapa__point minimapa__point--active" data-x="0" data-y="0"></span>
-    <span class="minimapa__point" data-x="1" data-y="0"></span>
-    <span class="minimapa__point" data-x="2" data-y="0"></span>
-    <span class="minimapa__point" data-x="0" data-y="1"></span>
-    <span class="minimapa__point" data-x="1" data-y="1"></span>
-    <span class="minimapa__point" data-x="2" data-y="1"></span>
+    <!-- Row 1 -->
+    <div class="minimapa__empty"></div>
+    <span class="minimapa__point" data-target="node-north" data-x="0" data-y="-1" title="Investigación">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"></path></svg>
+    </span>
+    <div class="minimapa__empty"></div>
+    
+    <!-- Row 2 -->
+    <span class="minimapa__point" data-target="node-west" data-x="-1" data-y="0" title="Intereses">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"></path></svg>
+    </span>
+    <span class="minimapa__point minimapa__point--active" data-target="node-center" data-x="0" data-y="0" title="Inicio (Centro)">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" stroke="none"><circle cx="12" cy="12" r="10"></circle></svg>
+    </span>
+    <span class="minimapa__point" data-target="node-east" data-x="1" data-y="0" title="Proyectos">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+    </span>
+    
+    <!-- Row 3 -->
+    <div class="minimapa__empty"></div>
+    <span class="minimapa__point" data-target="node-south" data-x="0" data-y="1" title="Contacto">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M19 12l-7 7-7-7"></path></svg>
+    </span>
+    <div class="minimapa__empty"></div>
   </div>
 </div>

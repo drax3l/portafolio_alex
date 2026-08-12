@@ -1,23 +1,25 @@
 {
   "persona": {
-    "nombre": "Alex",
-    "titulo": "Desarrollador Full Stack & Product Engineer",
+    "nombre": "Alex Jeanpier Quispe Sierra",
+    "titulo": "Estudiante de Ingeniería de Sistemas | Desarrollador Backend & Móvil",
     "resumen": "Creo experiencias digitales que combinan claridad, performance y una narrativa visual sólida.",
-    "ubicacion": "Lima, Perú",
+    "ubicacion": "Cusco, Perú",
     "disponibilidad": "Disponible para proyectos remotos y híbridos",
-    "email": "alex@portfolio.dev",
-    "linkedin": "https://www.linkedin.com/in/alex",
-    "github": "https://github.com/alex",
+    "email": "quispesierraalexjeanpier@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/alex-jeanpier-quispe-sierra-65784633a",
+    "github": "https://github.com/drax3l",
     "cv_url": "/static/docs/alex-cv.pdf"
   },
   "habilidades": {
     "principales": [
       "JavaScript",
       "TypeScript",
+      "Java",
       "Node.js",
-      "Express",
+      "Spring Boot",
       "PostgreSQL",
-      "React",
+      "MySQL",
+      "MongoDB",
       "React Native",
       "Python",
       "Docker",
@@ -29,11 +31,5 @@
       "Resolución de problemas",
       "Diseño orientado a producto"
     ]
-  },
-  "estadisticas": {
-    "proyectos_publicados": 12,
-    "anos_experiencia": 5,
-    "clientes_atendidos": 9,
-    "tasa_repeticion": 0.86
   }
 }

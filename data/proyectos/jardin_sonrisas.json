@@ -1,0 +1,23 @@
+{
+  "id": "jardin_sonrisas",
+  "orden": 5,
+  "activo": true,
+  "titulo": "Jardín Sonrisas",
+  "tipo": "Portal Web & Aula Virtual",
+  "etiqueta": "Full-Stack",
+  "color_etiqueta": "var(--accent-strong)",
+  "ano": "2023",
+  "resumen": "Plataforma web full-stack para una institución educativa infantil, con portal público y aula virtual privada.",
+  "stack": ["Node.js", "Express.js", "MVC", "JavaScript", "SSR"],
+  "descripcion_larga": [
+    "Plataforma web full-stack desarrollada para una institución educativa infantil.",
+    "Combina un portal institucional público con un módulo privado de aula virtual bajo el patrón de arquitectura MVC, asegurando rutas seguras y renderizado dinámico del lado del servidor."
+  ],
+  "enlaces": [
+    {
+      "tipo": "github",
+      "url": "https://github.com/drax3l/jardin_sonrisas.git",
+      "label": "Código Fuente"
+    }
+  ]
+}

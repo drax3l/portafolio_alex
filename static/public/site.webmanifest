@@ -1,16 +1,16 @@
 {
   "name": "Portafolio Alex",
   "short_name": "Alex",
-  "start_url": "/",
+  "start_url": "/index.html",
   "display": "standalone",
-  "background_color": "#07111c",
-  "theme_color": "#0ea5e9",
-  "description": "Portfolio personal de Alex con proyectos y investigación matemática.",
+  "background_color": "#020617",
+  "theme_color": "#38bdf8",
+  "description": "Portafolio personal de Alex — Backend, APIs REST, Mobile.",
   "icons": [
     {
-      "src": "/static/public/favicon.ico",
-      "sizes": "64x64",
-      "type": "image/x-icon"
+      "src": "/static/public/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
     }
   ]
 }

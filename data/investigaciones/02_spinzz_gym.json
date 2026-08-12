@@ -1,0 +1,21 @@
+{
+  "id": "inv_spinzz",
+  "orden": 2,
+  "titulo": "Diseño de Sistema de Información Integral para Spinzz Gym",
+  "curso": "Análisis y Diseño de Sistemas de Información I",
+  "fecha": "2026",
+  "etiqueta": "Arquitectura de Software",
+  "resumen": "Desarrollo inicial de un sistema de información orientado a mejorar la administración de un gimnasio mediante la automatización de procesos clave (clientes, membresías, clases y finanzas).",
+  "objetivos": [
+    "Optimizar la gestión de clientes y controlar eficientemente las membresías.",
+    "Planificar horarios de clases y brindar reportes que faciliten la toma de decisiones.",
+    "Eliminar la pérdida de tiempo administrativo causada por los sistemas manuales en papel."
+  ],
+  "metodologia": [
+    "Identificación de Stakeholders, Value Proposition Canvas y Scope Canvas.",
+    "Análisis de Factibilidad (Técnica, Económica, Legal, Operativa y de Tiempo).",
+    "Elicitación de requisitos mediante entrevistas y benchmarking UX."
+  ],
+  "conclusion": "El sistema planteado es completamente viable técnica, económica y operativamente. La implementación de este software MVP mejorará radicalmente la fidelización, reducirá los costos operativos y convertirá al gimnasio en un referente de innovación en el mercado.",
+  "documento_url": "static/docs/spinzz_gym.pdf"
+}
